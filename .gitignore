@@ -1,1 +1,4 @@
 .DS_Store
+
+# Copias de respaldo locales
+_respaldo-*/

@@ -6,11 +6,11 @@
         <title>Kattia Villegas | Diseñadora de productos accesibles</title>
         <meta
             name="description"
-            content="Portafolio de Kattia Villegas, diseñadora de productos accesibles enfocada en auditorías digitales WCAG." />
+            content="Kattia Villegas, diseñadora de productos accesibles. Reviso sitios y apps con las pautas WCAG y los rediseño para que todas las personas puedan usarlos." />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700;800&display=swap"
             rel="stylesheet" />
         <link rel="stylesheet" href="estilos.css" />
     </head>
@@ -18,285 +18,277 @@
     <body>
         <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
 
-        <header id="container">
-            <img class="logo" src="img/logo-kattia-web.png" alt="Kattia, UX UI Designer y accesibilidad" />
+        <header class="encabezado">
+            <a href="./" class="logo-enlace">
+                <img class="logo" src="img/logo-kattia-violeta.svg" alt="Kattia, ir al inicio" width="244" height="154" />
+            </a>
 
-            <nav class="navbar" aria-label="Principal">
+            <nav class="nav-principal" aria-label="Principal">
                 <ul>
-                    <li><a href="#portafolio">Casos de estudio</a></li>
+                    <li><a href="#casos">Casos de estudio</a></li>
                     <li><a href="#habilidades">Habilidades</a></li>
                     <li><a href="#contacto">Contacto</a></li>
+                    <li>
+                        <a
+                            href="Resume%20Kattia%20UX&amp;Accessibility.pdf"
+                            class="boton boton--secundario"
+                            target="_blank"
+                            rel="noopener">Currículum (PDF)<span class="sr-only">, se abre en una pestaña nueva</span></a>
+                    </li>
                 </ul>
             </nav>
         </header>
 
         <main id="contenido-principal" tabindex="-1">
-            <!-- Introducción al portafolio -->
-            <div id="Introduccion">
-                <h1 class="heading">
-                    Hola, <img class="kattiaux" src="img/Katty.jpeg" alt="" /> soy Kattia
-                </h1>
-
-                <p class="bienvenidos">
-                    Bienvenidos y bienvenidas a mi portafolio.<br />
-                    Soy <strong>diseñadora de productos accesibles</strong>,
-                    enfocada en auditorías digitales. Ayudo a las empresas a crear productos
-                    digitales que cumplan los estándares de las WCAG, siempre
-                    pensando en un diseño interactivo y funcional para todas las
-                    personas usuarias.
-                </p>
-            </div>
-
-            <section id="portafolio" aria-labelledby="titulo-casos">
-                <h2 id="titulo-casos">Casos de estudio</h2>
-                <p class="centrado">
-                    Casos centrados en eliminar barreras digitales mediante la
-                    resolución estratégica de problemas complejos y el diseño
-                    UX/UI accesible.
-                </p>
-
-                <!-- Tarjetas de casos de estudio.
-                     PENDIENTE: agregar en cada tarjeta, al final de .card_content, el enlace a su caso:
-                     <a href="URL-DEL-CASO" class="btn">Ir al caso<span class="sr-only">: nombre del caso</span></a> -->
-                <div id="card_estudio">
-                    <article class="card">
-                        <img
-                            src="img/Huli imagen de adulto mayor.png"
-                            alt="Persona adulta mayor usando el sitio web de Huli Costa Rica en una computadora portátil"
-                            loading="lazy" />
-                        <div class="card_content">
-                            <h3>Huli Costa Rica</h3>
-                            <p class="card_tipo">Auditoría de accesibilidad</p>
-                            <p class="card_nota">
-                                <strong>Caso de estudio académico:</strong> realizado
-                                con fines de aprendizaje, sin relación ni encargo
-                                de la empresa.
-                            </p>
-                            <p class="descripcion">
-                                Se analizan en detalle los componentes, el layout
-                                y la funcionalidad del flujo principal de Huli
-                                Costa Rica según los estándares de las WCAG 2.2,
-                                para identificar las principales barreras que
-                                enfrentan las personas usuarias con discapacidad.
-                            </p>
-                            <ul class="etiquetas" aria-label="Etiquetas">
-                                <li class="etiqueta">Auditoría de accesibilidad</li>
-                                <li class="etiqueta">Web</li>
-                                <li class="etiqueta">Salud</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <img
-                            src="img/Davibank AI.png"
-                            alt="Persona revisando el sitio web de Davibank en una computadora portátil"
-                            loading="lazy" />
-                        <div class="card_content">
-                            <h3>Banco Davibank</h3>
-                            <p class="card_tipo">Análisis de accesibilidad</p>
-                            <p class="card_nota">
-                                <strong>Caso de estudio académico:</strong> realizado
-                                con fines de aprendizaje, sin relación ni encargo
-                                de la empresa.
-                            </p>
-                            <p class="descripcion">
-                                Caso de estudio con una auditoría de accesibilidad
-                                que combina herramientas automatizadas, revisión
-                                manual e inspección de la navegación con teclado
-                                y VoiceOver.
-                            </p>
-                            <ul class="etiquetas" aria-label="Etiquetas">
-                                <li class="etiqueta">Accesibilidad</li>
-                                <li class="etiqueta">Web</li>
-                                <li class="etiqueta">Banca</li>
-                            </ul>
-                        </div>
-                    </article>
-
-                    <article class="card">
-                        <img
-                            src="img/nicoyazul app.png"
-                            alt="Teléfono con la aplicación Nicoya Azul junto al texto Comercios y Emprendedores Locales"
-                            loading="lazy" />
-                        <div class="card_content">
-                            <h3>Nicoya Azul App</h3>
-                            <p class="card_tipo">Diseño UX/UI</p>
-                            <p class="descripcion">
-                                Se analizan los perfiles de las personas usuarias
-                                y se rediseña la app con la paleta de colores del
-                                cliente, para mejorar la interfaz y hacerla más
-                                amigable e intuitiva.
-                            </p>
-                            <ul class="etiquetas" aria-label="Etiquetas">
-                                <li class="etiqueta">UX Design</li>
-                                <li class="etiqueta">UI Design</li>
-                                <li class="etiqueta">App</li>
-                                <li class="etiqueta">Informativo</li>
-                            </ul>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="box box-centrada">
-                    <a
-                        href="https://www.behance.net/katyvillegas"
-                        target="_blank"
-                        rel="noopener"
-                        class="button_box">Visitar mi Behance<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-                </div>
-            </section>
-
-            <section id="habilidades" aria-labelledby="titulo-habilidades">
-                <h2 id="titulo-habilidades">Habilidades</h2>
-                <p class="centrado">
-                    Con experiencia en diseño UX/UI, me especializo en transformar
-                    las barreras digitales en oportunidades inclusivas a través de
-                    consultoría experta en accesibilidad.
-                </p>
-
-                <div id="skills">
-                    <div class="skillscard">
-                        <img src="img/emoji_people.png" alt="" />
-                        <div class="experiencia">
-                            <h3>4+ años de experiencia</h3>
-                            <p class="descripcion">
-                                Licenciada en Marketing, con especialidad en UX y
-                                UI y más de 4 años de experiencia en banca.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="skillscard">
-                        <img src="img/art_track.png" alt="" />
-                        <div class="experiencia">
-                            <h3>UX &amp; UI Design</h3>
-                            <p class="descripcion">
-                                Investigación de usuarios, prototipos de alta
-                                fidelidad y uso de la metodología Design Thinking.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="skillscard">
-                        <img src="img/phonelink.png" alt="" />
-                        <div class="experiencia">
-                            <h3>HTML y CSS</h3>
-                            <p class="descripcion">
-                                Conocimientos en maquetación con HTML y CSS.
-                                Creación de estructura para correos y landing pages.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="skillscard">
-                        <img src="img/icono_wheelchair_pickup.png" alt="" />
-                        <div class="experiencia">
-                            <h3>Accesibilidad</h3>
-                            <p class="descripcion">
-                                Experta en criterios de WCAG 2.2, auditorías de
-                                accesibilidad y creación de handoffs accesibles.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="skillscard">
-                        <img src="img/icono_work.png" alt="" />
-                        <div class="experiencia">
-                            <h3>Marketing</h3>
-                            <p class="descripcion">
-                                Licenciada en comunicación y mercadeo, con unos 6
-                                años de experiencia en diseño y estrategias.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="skillscard">
-                        <img src="img/icono_groups.png" alt="" />
-                        <div class="experiencia">
-                            <h3>Colaboración efectiva</h3>
-                            <p class="descripcion">
-                                Comunicación efectiva con equipos de marketing,
-                                desarrollo y control de calidad.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="contacto" aria-labelledby="titulo-contacto">
-                <div class="contacto">
-                    <h2 id="titulo-contacto">¡Conversemos!</h2>
-                    <p class="centrado">
-                        Si quieres conocer más sobre mi trabajo, no dudes en
-                        contactarme.
+            <!-- Inicio -->
+            <section class="inicio" aria-labelledby="titulo-inicio">
+                <div class="inicio__texto">
+                    <p class="antetitulo">Diseño UX/UI · Accesibilidad digital</p>
+                    <h1 id="titulo-inicio">Hola, soy Kattia</h1>
+                    <p class="tagline">
+                        <span class="tecla-tab" aria-hidden="true">⇥</span>
+                        Diseño que abre paso
                     </p>
+                    <p class="inicio__intro">
+                        Soy diseñadora de productos accesibles. Reviso sitios y apps
+                        con las pautas WCAG y los rediseño para que todas las
+                        personas puedan usarlos.
+                    </p>
+                    <div class="acciones">
+                        <a href="#casos" class="boton boton--primario">Ver casos de estudio</a>
+                        <a href="mailto:kattiaux@gmail.com" class="boton boton--secundario">Escribirme</a>
+                    </div>
+                </div>
 
-                    <div class="box box-centrada">
+                <div class="inicio__foto">
+                    <img src="img/Katty.jpeg" alt="Retrato de Kattia Villegas sonriendo" width="380" height="420" />
+                </div>
+            </section>
+
+            <!-- Casos de estudio -->
+            <section id="casos" class="seccion" aria-labelledby="titulo-casos">
+                <div class="seccion__encabezado">
+                    <p class="numeracion">01 · Trabajo</p>
+                    <h2 id="titulo-casos">Casos de estudio</h2>
+                    <p class="seccion__intro">
+                        Proyectos para quitar barreras digitales: auditorías de
+                        accesibilidad y diseño UX/UI.
+                    </p>
+                </div>
+
+                <!-- PENDIENTE: cuando cada caso tenga su página, agrega al final de .caso__contenido:
+                     <a href="URL-DEL-CASO" class="boton boton--secundario">Ver el caso de Huli</a> -->
+                <ul class="lista-casos" role="list">
+                    <li>
+                        <article class="caso" aria-labelledby="caso-huli">
+                            <img
+                                class="caso__imagen"
+                                src="img/Huli imagen de adulto mayor.png"
+                                alt="Persona adulta mayor usando el sitio web de Huli Costa Rica en una computadora portátil"
+                                loading="lazy" />
+                            <div class="caso__contenido">
+                                <p class="caso__tipo">Auditoría de accesibilidad</p>
+                                <h3 id="caso-huli">Huli Costa Rica</h3>
+                                <p class="caso__nota">
+                                    <strong>Caso de estudio académico:</strong> realizado
+                                    con fines de aprendizaje, sin relación ni encargo
+                                    de la empresa.
+                                </p>
+                                <p class="caso__descripcion">
+                                    Reviso los componentes, el diseño y el flujo
+                                    principal de Huli con las WCAG 2.2 para encontrar
+                                    las barreras que enfrentan las personas con
+                                    discapacidad.
+                                </p>
+                                <ul class="etiquetas" aria-label="Etiquetas">
+                                    <li>Auditoría</li>
+                                    <li>Web</li>
+                                    <li>Salud</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li>
+                        <article class="caso" aria-labelledby="caso-davibank">
+                            <img
+                                class="caso__imagen"
+                                src="img/Davibank AI.png"
+                                alt="Persona revisando el sitio web de Davibank en una computadora portátil"
+                                loading="lazy" />
+                            <div class="caso__contenido">
+                                <p class="caso__tipo">Análisis de accesibilidad</p>
+                                <h3 id="caso-davibank">Banco Davibank</h3>
+                                <p class="caso__nota">
+                                    <strong>Caso de estudio académico:</strong> realizado
+                                    con fines de aprendizaje, sin relación ni encargo
+                                    de la empresa.
+                                </p>
+                                <p class="caso__descripcion">
+                                    Auditoría que combina herramientas automáticas,
+                                    revisión manual y pruebas con teclado y VoiceOver.
+                                </p>
+                                <ul class="etiquetas" aria-label="Etiquetas">
+                                    <li>Accesibilidad</li>
+                                    <li>Web</li>
+                                    <li>Banca</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </li>
+
+                    <li>
+                        <article class="caso" aria-labelledby="caso-nicoya">
+                            <img
+                                class="caso__imagen"
+                                src="img/nicoyazul app.png"
+                                alt="Teléfono con la aplicación Nicoya Azul junto al texto Comercios y Emprendedores Locales"
+                                loading="lazy" />
+                            <div class="caso__contenido">
+                                <p class="caso__tipo">Diseño UX/UI</p>
+                                <h3 id="caso-nicoya">Nicoya Azul App</h3>
+                                <p class="caso__descripcion">
+                                    Analizo a las personas usuarias y rediseño la app
+                                    con la paleta del cliente para que sea más clara y
+                                    fácil de usar.
+                                </p>
+                                <ul class="etiquetas" aria-label="Etiquetas">
+                                    <li>UX</li>
+                                    <li>UI</li>
+                                    <li>App</li>
+                                </ul>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Habilidades -->
+            <section id="habilidades" class="seccion" aria-labelledby="titulo-habilidades">
+                <div class="seccion__encabezado">
+                    <p class="numeracion">02 · Experiencia</p>
+                    <h2 id="titulo-habilidades">Habilidades</h2>
+                    <p class="seccion__intro">
+                        Diseño UX/UI con especialidad en accesibilidad digital.
+                    </p>
+                </div>
+
+                <ul class="habilidades" role="list">
+                    <li class="habilidad">
+                        <span class="habilidad__icono"><img src="img/icono_wheelchair_pickup-azul.png" alt="" /></span>
+                        <div>
+                            <h3>Accesibilidad</h3>
+                            <p>Criterios WCAG 2.2, auditorías y entregas de diseño accesibles.</p>
+                        </div>
+                    </li>
+                    <li class="habilidad">
+                        <span class="habilidad__icono"><img src="img/art_track-azul.png" alt="" /></span>
+                        <div>
+                            <h3>UX &amp; UI Design</h3>
+                            <p>Investigación con personas usuarias, prototipos y Design Thinking.</p>
+                        </div>
+                    </li>
+                    <li class="habilidad">
+                        <span class="habilidad__icono"><img src="img/emoji_people-azul.png" alt="" /></span>
+                        <div>
+                            <h3>7+ años de experiencia</h3>
+                            <p>Licenciada en Marketing, con especialidad en UX y UI y experiencia en banca.</p>
+                        </div>
+                    </li>
+                    <li class="habilidad">
+                        <span class="habilidad__icono"><img src="img/phonelink-azul.png" alt="" /></span>
+                        <div>
+                            <h3>HTML y CSS</h3>
+                            <p>Maquetación de sitios, correos y landing pages.</p>
+                        </div>
+                    </li>
+                    <li class="habilidad">
+                        <span class="habilidad__icono"><img src="img/icono_work-azul.png" alt="" /></span>
+                        <div>
+                            <h3>Marketing</h3>
+                            <p>Comunicación y mercadeo, con 6 años en diseño y estrategia.</p>
+                        </div>
+                    </li>
+                    <li class="habilidad">
+                        <span class="habilidad__icono"><img src="img/icono_groups-azul.png" alt="" /></span>
+                        <div>
+                            <h3>Colaboración</h3>
+                            <p>Trabajo con equipos de marketing, desarrollo y control de calidad.</p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- Contacto -->
+            <section id="contacto" class="seccion seccion--contacto" aria-labelledby="titulo-contacto">
+                <div class="contacto">
+                    <p class="numeracion">03 · Contacto</p>
+                    <h2 id="titulo-contacto">¡Conversemos!</h2>
+                    <p class="seccion__intro">
+                        ¿Quieres revisar la accesibilidad de tu sitio o tu app?
+                        Escríbeme y conversamos.
+                    </p>
+                    <div class="acciones">
+                        <a href="mailto:kattiaux@gmail.com" class="boton boton--primario">Escribir a kattiaux@gmail.com</a>
                         <a
                             href="Resume%20Kattia%20UX&amp;Accessibility.pdf"
-                            class="link_interno"
+                            class="boton boton--secundario"
                             target="_blank"
-                            rel="noopener">Ver mi currículum<span class="sr-only"> (PDF, se abre en una pestaña nueva)</span></a>
-
+                            rel="noopener">Ver mi currículum (PDF)<span class="sr-only">, se abre en una pestaña nueva</span></a>
                         <a
                             href="https://www.linkedin.com/in/kattiavillegascespedes/"
+                            class="boton boton--secundario"
                             target="_blank"
-                            rel="noopener"
-                            class="button_box">Visitar mi LinkedIn<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-
-                        <a href="mailto:kattiaux@gmail.com" class="connect-email">
-                            <svg class="email-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                            kattiaux@gmail.com
-                        </a>
+                            rel="noopener">LinkedIn<span class="sr-only">, se abre en una pestaña nueva</span></a>
+                        <a
+                            href="https://www.instagram.com/kattiadesign/"
+                            class="boton boton--secundario"
+                            target="_blank"
+                            rel="noopener">Instagram<span class="sr-only">, se abre en una pestaña nueva</span></a>
                     </div>
                 </div>
             </section>
         </main>
 
-        <footer>
-            <p class="footer-nombre">Kattia Villegas</p>
-            <p class="footer">Diseñadora de productos accesibles · Consultoría en accesibilidad</p>
-
-            <nav class="navfooter" aria-label="Pie de página">
-                <ul>
-                    <li><a href="#portafolio">Casos de estudio</a></li>
-                    <li><a href="#habilidades">Habilidades</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-            </nav>
-
-            <hr />
-
-            <div id="final_footer">
-                <p class="finalp">© 2026 - Kattia Villegas</p>
-
-                <div class="socialmedia">
-                    <a
-                        href="https://www.linkedin.com/in/kattiavillegascespedes/"
-                        target="_blank"
-                        rel="noopener"
-                        aria-label="LinkedIn (se abre en una pestaña nueva)">
-                        <img src="img/linkedinlogo.png" alt="" />
-                    </a>
-                    <a
-                        href="https://www.behance.net/katyvillegas/"
-                        target="_blank"
-                        rel="noopener"
-                        aria-label="Behance (se abre en una pestaña nueva)">
-                        <img src="img/behance.png" alt="" />
-                    </a>
-                    <a
-                        href="https://www.figma.com/@kattyux"
-                        target="_blank"
-                        rel="noopener"
-                        aria-label="Figma (se abre en una pestaña nueva)">
-                        <img src="img/figmalogo.png" alt="" />
-                    </a>
+        <footer class="pie">
+            <div class="pie__fila">
+                <div>
+                    <p class="pie__nombre">Kattia Villegas</p>
+                    <p class="pie__rol">Diseñadora de productos accesibles</p>
                 </div>
+                <nav aria-label="Pie de página">
+                    <ul class="pie__nav">
+                        <li><a href="#casos">Casos de estudio</a></li>
+                        <li><a href="#habilidades">Habilidades</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="pie__fila pie__fila--inferior">
+                <p class="pie__copy">© 2026 · Kattia Villegas</p>
+                <ul class="redes" aria-label="Redes sociales">
+                    <li>
+                        <a href="https://www.linkedin.com/in/kattiavillegascespedes/" target="_blank" rel="noopener" aria-label="LinkedIn, se abre en una pestaña nueva">
+                            <img src="img/linkedinlogo-azul.png" alt="" />
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.instagram.com/kattiadesign/" target="_blank" rel="noopener" aria-label="Instagram, se abre en una pestaña nueva">
+                            <img src="img/instagramlogo-azul.png" alt="" />
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.behance.net/katyvillegas/" target="_blank" rel="noopener" aria-label="Behance, se abre en una pestaña nueva">
+                            <img src="img/behance-azul.png" alt="" />
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.figma.com/@kattyux" target="_blank" rel="noopener" aria-label="Figma, se abre en una pestaña nueva">
+                            <img src="img/figmalogo-azul.png" alt="" />
+                        </a>
+                    </li>
+                </ul>
             </div>
         </footer>
     </body>
